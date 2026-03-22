@@ -1,0 +1,209 @@
+@media screen and (min-width: 768px) {
+    .container {
+        max-width: 720px;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 999;
+    }
+
+    .nav_container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    ul {
+        flex-direction: row;
+    }
+
+    .sub {
+        margin-top: 0;
+    }
+
+    .footer_container {
+        display: flex;
+    }
+
+    .footer_center {
+        width: 25%;
+    }
+
+    .footer_left {
+        width: 75%;
+    }
+
+    .section_six {
+        margin: auto;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .left img {
+        transform: rotate(3deg);
+    }
+
+    .flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .right {
+        width: 50%;
+    }
+
+    .left {
+        width: 50%;
+    }
+
+    .left img {
+        height: auto;
+    }
+
+    .s_container {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .new,
+    .viral,
+    .hot {
+        position: absolute;
+        top: 10px;
+        right: 0;
+    }
+
+    .l_container {
+        display: flex;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    .right_articles {
+        width: 70%;
+        font-size: 15px;
+        font-weight: 500;
+        flex: 2;
+        margin-bottom: 50px;
+    }
+
+    .article {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        height: auto;
+        padding: 20px;
+        line-height: 20px;
+        margin-block: 50px;
+    }
+
+    .right_articles .footer {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .left_articles {
+        width: 30%;
+        margin-top: 0;
+    }
+
+    .trend_now {
+        margin-top: 0;
+        margin-bottom: 30px;
+    }
+
+    .trend_now h2 {
+        font-size: 20px;
+        font-weight: 900;
+    }
+
+    .number h3 {
+        font-size: 40px;
+    }
+
+    .left_articles {
+        position: sticky;
+        top: 20px;
+        align-self: flex-start;
+    }
+
+    .categories h3 {
+        font-size: 20px;
+        margin-block: 20px;
+    }
+
+    .opinion {
+        font-size: 15px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+
+    .section_four .section_item {
+        display: flex;
+        gap: 30px;
+    }
+
+    .item {
+        width: 50%;
+    }
+
+    .testimonials {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        margin-top: 0;
+    }
+
+    .testimonials .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cards {
+        width: 90%;
+        margin-block: 5px;
+    }
+
+    .inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .author_info {
+        width: calc(50% - 10px);
+        border: 5px solid black;
+    }
+
+    .author_info:nth-child(3) {
+        width: 50%;
+    }
+}
+
+@media screen and (min-width: 1400px) {
+    .inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 50px;
+    }
+
+    .author_info {
+        flex: 1;
+        border-bottom: 3px;
+        line-height: 25px;
+    }
+}
